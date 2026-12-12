@@ -55,13 +55,13 @@ The project also includes a real troubleshooting incident involving Windows netw
 
 ```mermaid
 flowchart TD
-    A[Windows Client - G Drive] <-->|SMB TCP 445| B[CentOS Stream 9 VM]
-    B --> C[Firewalld]
-    C --> D[Samba Service]
-    D --> E[User Authentication]
-    E --> F[Linux Permissions and SELinux]
-    F --> G[GarrFiles Shared Directory]
-    G --> H[/srv/samba/garrfiles]
+    A["Windows Client - G Drive"] <-->|SMB TCP 445| B["CentOS Stream 9 VM"]
+    B --> C["Firewalld"]
+    C --> D["Samba Service"]
+    D --> E["User Authentication"]
+    E --> F["Linux Permissions and SELinux"]
+    F --> G["GarrFiles Shared Directory"]
+    G --> H["/srv/samba/garrfiles"]
 ```
 
 ## Project Objectives
