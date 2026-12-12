@@ -369,4 +369,67 @@ Sanitized screenshots will be added to this repository.
 
 Linux Systems Administration | Enterprise IT Operations | Infrastructure | Troubleshooting
 
+
+---
+
+## Technical Evidence and Validation
+
+The following screenshots document the deployment, configuration, security controls, and operational validation of the Samba file server.
+
+### 1. System Environment
+
+![System Environment](screenshots/01-system-environment.png)
+
+### 2. Operating System Verification
+
+![OS Verification](screenshots/02-os-verification.png)
+
+### 3. Samba Package Verification
+
+![Package Verification](screenshots/03-samba-package-verification.png)
+
+### 4. Samba Service Status
+
+![Service Status](screenshots/04-samba-service-status.png)
+
+### 5. Configuration Validation
+
+![Configuration Validation](screenshots/05a-samba-configuration-validation.png)
+
+![Share Configuration](screenshots/05b-samba-share-configuration.png)
+
+### 6. Network Port Validation
+
+![Network Ports](screenshots/06-network-port-validation.png)
+
+### 7. Permissions and User Authentication
+
+![Permissions and Authentication](screenshots/07-permissions-and-authentication.png)
+
+### 8. SELinux Security Validation
+
+![SELinux Validation](screenshots/08-selinux-validation.png)
+
+### 9. Firewall Configuration
+
+![Firewall Validation](screenshots/09-firewall-validation.png)
+
+### 10. Samba Authentication Test
+
+![Authentication Test](screenshots/10-samba-authentication-test.png)
+
+### 11. Windows Network Connectivity
+
+![Windows Connectivity](screenshots/11-windows-connectivity-validation.png)
+
+### 12. Cross-Platform File Validation
+
+![Cross-Platform Validation](screenshots/12-cross-platform-file-validation.png)
+
+![File Permissions](screenshots/12a-file-permissions-validation.png)
+
+---
+
+*Network addresses and unique system identifiers have been redacted from selected screenshots for privacy.*
+
 This project is part of an ongoing hands-on Linux administration portfolio focused on developing and demonstrating practical enterprise infrastructure skills.
